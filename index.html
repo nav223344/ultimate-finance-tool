@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ultimate Finance Tool: GST, EMI, Multi-Currency, Calendar">
+<title>Ultimate Finance Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Ultimate Finance Tool</h1>
+<p>GST, EMI, Multi-Currency, Calendar & More</p>
+</header>
+
+<section id="gst">
+<h2>GST Calculator</h2>
+<input type="number" id="gstAmount" placeholder="Enter Amount">
+<input type="number" id="gstRate" placeholder="Enter GST %">
+<button onclick="calculateGST()">Calculate</button>
+<p id="gstResult"></p>
+</section>
+
+<section id="emi">
+<h2>EMI Calculator</h2>
+<input type="number" id="loanAmount" placeholder="Loan Amount">
+<input type="number" id="interestRate" placeholder="Annual Interest %">
+<input type="number" id="loanTerm" placeholder="Term (Years)">
+<button onclick="calculateEMI()">Calculate</button>
+<p id="emiResult"></p>
+</section>
+
+<section id="currency">
+<h2>Multi-Currency Converter</h2>
+<input type="number" id="amount" placeholder="Enter Amount">
+<select id="currencyFrom"></select>
+<select id="currencyTo"></select>
+<button onclick="convertCurrency()">Convert</button>
+<p id="currencyResult"></p>
+</section>
+
+<section id="calendar">
+<h2>Calendar</h2>
+<input type="date" id="calendarInput">
+<p id="calendarResult"></p>
+</section>
+
+<footer>
+<hr>
+<div class="affiliate">
+<h3>Recommended Finance Apps</h3>
+<p>
+<a href="#">Investment App</a> |
+<a href="#">Loan App</a> |
+<a href="#">Credit Card App</a>
+</p>
+<p>© 2025 Ultimate Finance Tool</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
